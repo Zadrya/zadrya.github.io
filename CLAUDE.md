@@ -5,6 +5,7 @@ The Zadrya website, served by GitHub Pages at `zadrya.github.io`: landing page, 
 ## Commands
 
 - `make setup`: install the git hooks (lefthook), once per clone.
+- `make serve`: show the site at `http://localhost:8000`.
 - `make check`: lint, license metadata and tests. Run before every commit.
 - `make ci`: everything CI runs, including authorship and commitlint. Run before opening a pull request.
 
@@ -22,7 +23,11 @@ Local tools (Homebrew): `lefthook actionlint yamllint markdownlint-cli2 zizmor r
 
 ## Gotchas
 
-- `index.html` is a placeholder: the real site and the Pages deployment are built in Phase 7.
+- The site is hand-written HTML and one stylesheet, with no build step. GitHub Pages serves `main`: a merge publishes every file that `_config.yml` does not exclude. The header and the footer are repeated in every page, so change them in all.
+- Every page has its translation under `es/` with the same elements in the same order. `scripts/check-site.py` (in `make lint`) checks this, the links, the pictures, and that nothing comes from another host; `scripts/test-check-site.sh` tests it. The content security policy blocks inline styles and scripts.
+- The download links need two files with fixed names in the latest release of Zadrya/Application: `zadrya.apk` and `zadrya.apk.sha256`. A release without them breaks the button.
+- `privacy/` must match what the app does (Application, ADR 0046, 0053 and 0055, and `tool/permissions.allowed`): change it, and its date, before an app version that changes this. The certificate in `install/` is `tool/release-certificate.sha256` of the app.
+- The screenshots in `assets/shots/` are rendered from the app with invented data: neutral titles, common doses at most, no real person. The fonts are subsets of the app's Inter files, for English and Spanish.
 - Spanish is allowed here only in the Spanish pages of the site.
 - Actions must be pinned by full commit SHA: the organization enforces it and unpinned workflows do not start.
 - The shared scripts in `scripts/` and the base workflows are duplicated in all four Zadrya repositories on purpose, so that each repository can run `make ci` on its own. When you change one, change it in all four.

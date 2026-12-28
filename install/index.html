@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!--
+SPDX-FileCopyrightText: Zadrya contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>Install Zadrya on Android</title>
+    <meta name="description" content="How to install, check and update Zadrya on an Android phone.">
+    <meta name="theme-color" content="#0b1026">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Install Zadrya on Android">
+    <meta property="og:description" content="How to install, check and update Zadrya on an Android phone.">
+    <meta property="og:url" content="https://zadrya.github.io/install/">
+    <meta property="og:image" content="https://zadrya.github.io/assets/share-en.png">
+    <link rel="canonical" href="https://zadrya.github.io/install/">
+    <link rel="alternate" hreflang="en" href="https://zadrya.github.io/install/">
+    <link rel="alternate" hreflang="es" href="https://zadrya.github.io/es/install/">
+    <link rel="alternate" hreflang="x-default" href="https://zadrya.github.io/install/">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/icon-180.png">
+    <link rel="stylesheet" href="/assets/site.css">
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the content</a>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="36" height="36">Zadrya</a>
+        <nav aria-label="Main">
+          <a href="/install/" aria-current="page">Install</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/support/">Support</a>
+          <a href="/es/install/" hreflang="es" lang="es">Español</a>
+        </nav>
+      </div>
+    </header>
+    <main id="content">
+      <div class="page-head">
+        <div class="wrap">
+          <h1>Install Zadrya</h1>
+          <p class="lead">Zadrya is not in the app stores yet. Until then you install it from its file, in about two minutes.</p>
+        </div>
+      </div>
+      <div class="dawn text">
+        <div class="wrap">
+          <h2>Install it</h2>
+          <ol>
+            <li>On your phone, <a href="https://github.com/Zadrya/Application/releases/latest/download/zadrya.apk">download the file</a> (about 50 MB). It needs Android 8 or later.</li>
+            <li>Open the file. Android asks once whether your browser may install apps: allow it.</li>
+            <li>Play Protect may say that it does not know the app. That is expected for an app outside the store. Go on only if the file came from this page.</li>
+            <li>Open Zadrya and choose "Start fresh", or import a journal you already have.</li>
+          </ol>
+          <p>Afterwards you can take the permission to install apps away from your browser again.</p>
+          <h2>Update it</h2>
+          <p>Zadrya does not look for new versions of itself, so come back here now and then. Download the new file, open it and choose "Update". Your journal stays.</p>
+          <p><strong>Never remove the app to update it.</strong> Removing it deletes your journal. If Android refuses the update, change nothing and <a href="/support/">ask for help</a>.</p>
+          <h2>Keep a copy of your journal</h2>
+          <p>Your journal is only on your phone, and in no backup of the phone. If you lose the phone, it is gone. Use "Export data" in Settings now and then, and always before you change phones. Keep the password too: without it nobody can open the file, and nobody can reset it.</p>
+          <h2>If reminders do not come</h2>
+          <p>Some phones put apps to sleep when you have not opened them for some days. On a Samsung, open Settings, Battery, "Background usage limits", and add Zadrya to "Never auto sleeping apps".</p>
+          <h2>Check the file (optional)</h2>
+          <p>Compare the SHA-256 of the file with <a href="https://github.com/Zadrya/Application/releases/latest/download/zadrya.apk.sha256">the published one</a>. On a Mac or Linux:</p>
+          <p><code>shasum -a 256 zadrya.apk</code></p>
+          <p>On Windows, in PowerShell:</p>
+          <p><code>Get-FileHash zadrya.apk</code></p>
+          <p>Every version is signed with the same certificate. Its SHA-256 is:</p>
+          <p><code>3d6cdd23128da2e1ef3fc466dfbbda6430448b39a05e50cec69c4af57c0ecb25</code></p>
+          <h2>iPhone</h2>
+          <p>The iPhone version exists, but it can only be shared through the App Store, which comes later.</p>
+          <p>All versions and their notes are on <a href="https://github.com/Zadrya/Application/releases">GitHub</a>.</p>
+        </div>
+      </div>
+    </main>
+    <footer class="dawn">
+      <div class="wrap">
+        <a href="/install/">Install</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/support/">Support</a>
+        <a href="https://github.com/Zadrya/Application">Source code</a>
+        <p>Licensed under GPL-3.0-or-later. Substance data derived from PsychonautWiki, under CC BY-SA 4.0. Zadrya is not medical advice and does not encourage drug use.</p>
+      </div>
+    </footer>
+  </body>
+</html>

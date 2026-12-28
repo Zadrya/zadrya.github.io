@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zadrya.github.io/sitemap.xml

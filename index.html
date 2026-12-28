@@ -1,25 +1,188 @@
+<!DOCTYPE html>
 <!--
 SPDX-FileCopyrightText: Zadrya contributors
 SPDX-License-Identifier: GPL-3.0-or-later
 -->
-<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Zadrya</title>
-    <style>
-      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0B1026; color: #ECEAF4; font-family: system-ui, sans-serif; }
-      main { padding: 2rem; max-width: 32rem; text-align: center; }
-      h1 { color: #D4A84A; font-weight: 600; }
-      p { color: #9AA0BF; line-height: 1.5; }
-    </style>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>Zadrya: a private harm reduction journal</title>
+    <meta name="description" content="A free, open source harm reduction journal for Android. Log doses, see how long they last and check combinations. Your journal stays on your phone.">
+    <meta name="theme-color" content="#0b1026">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Zadrya: a private harm reduction journal">
+    <meta property="og:description" content="A free, open source harm reduction journal for Android. Log doses, see how long they last and check combinations. Your journal stays on your phone.">
+    <meta property="og:url" content="https://zadrya.github.io/">
+    <meta property="og:image" content="https://zadrya.github.io/assets/share-en.png">
+    <link rel="canonical" href="https://zadrya.github.io/">
+    <link rel="alternate" hreflang="en" href="https://zadrya.github.io/">
+    <link rel="alternate" hreflang="es" href="https://zadrya.github.io/es/">
+    <link rel="alternate" hreflang="x-default" href="https://zadrya.github.io/">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/icon-180.png">
+    <link rel="stylesheet" href="/assets/site.css">
   </head>
   <body>
-    <main>
-      <h1>Zadrya</h1>
-      <p>A harm reduction journal for iOS and Android. Free, open source, and no data ever leaves the device.</p>
-      <p>Coming soon.</p>
+    <a class="skip" href="#content">Skip to the content</a>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="36" height="36">Zadrya</a>
+        <nav aria-label="Main">
+          <a href="/install/">Install</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/support/">Support</a>
+          <a href="/es/" hreflang="es" lang="es">Español</a>
+        </nav>
+      </div>
+    </header>
+    <main id="content">
+      <div class="hero">
+        <svg class="horizon" viewBox="0 0 1440 270" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#1c2550" d="M0 246 C560 246 720 70 1000 70 C1200 70 1280 150 1440 170 V270 H0 Z" />
+          <path fill="none" stroke="#dce4ff" stroke-opacity=".55" stroke-width="3" vector-effect="non-scaling-stroke" d="M0 246 C560 246 720 70 1000 70 C1200 70 1280 150 1440 170" />
+        </svg>
+        <div class="wrap">
+          <div class="copy">
+          <h1>Your journal stays on your phone.</h1>
+          <p class="lead">Zadrya is a free, open source harm reduction journal. Log what you take, see how long it lasts, and get a warning before a combination known to be dangerous.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/Zadrya/Application/releases/latest/download/zadrya.apk">Download for Android</a>
+            <a href="/install/">How to install it</a>
+          </div>
+          <p class="fine">Android 8 or later, about 50 MB. For adults. The iPhone version comes later.</p>
+          </div>
+          <div class="phone"><img src="/assets/shots/experience-en.webp" width="800" height="1732" alt="An experience in Zadrya: the effects of each dose drawn as a curve, with a line at the present moment."></div>
+        </div>
+      </div>
+      <div class="features">
+        <div class="wrap">
+          <div class="row">
+            <div>
+              <h2>See the range while you type</h2>
+              <p>The form shows the dose ranges known for that substance and route. They come from PsychonautWiki and are not a recommendation. Once saved, the dose becomes a curve with its onset, peak and end, when its durations are known. Drag along it to read any moment. If you plan another dose, you see how the two would add up.</p>
+            </div>
+            <div class="phone"><img src="/assets/shots/log-en.webp" width="800" height="1732" alt="Logging a dose, with the dose ranges of the substance below it." loading="lazy"></div>
+          </div>
+          <div class="row">
+            <div>
+              <h2>Check a combination first</h2>
+              <p>Pick two or more substances and see what is known about them together. Zadrya also checks when you log, against everything that may still be active. When there is no data it says so: no data does not mean safe.</p>
+            </div>
+            <div class="phone"><img src="/assets/shots/checker-en.webp" width="800" height="1732" alt="The interaction checker with a warning about a combination." loading="lazy"></div>
+          </div>
+          <div class="row">
+            <div>
+              <h2>Look back honestly</h2>
+              <p>The calendar and the statistics show how often you take something, how much, and how long your tolerance may need to come down.</p>
+            </div>
+            <div class="phone"><img src="/assets/shots/calendar-en.webp" width="800" height="1732" alt="A month in the calendar, with a colored dot for each substance." loading="lazy"></div>
+          </div>
+          <p class="fine example">The pictures show example data. The curves are estimates from published durations, not measurements of a person.</p>
+        </div>
+      </div>
+      <div class="more">
+        <div class="wrap">
+          <h2>What else it does</h2>
+          <ul class="list">
+            <li>
+              <h3>292 substances</h3>
+              <p>Doses, durations and interactions from PsychonautWiki, on your phone and without a connection.</p>
+            </li>
+            <li>
+              <h3>Your own substances and units</h3>
+              <p>Add what the catalog does not have, and count in pills, drops or sprays.</p>
+            </li>
+            <li>
+              <h3>Any route, any dose</h3>
+              <p>If the dose is unknown, log it as unknown. Zadrya never guesses it.</p>
+            </li>
+            <li>
+              <h3>Reminders</h3>
+              <p>For planned doses, supplements and drinking water. They come with the app closed too, sometimes late.</p>
+            </li>
+            <li>
+              <h3>Widget and Lock Screen</h3>
+              <p>The active experience at a glance, with the substance names hidden if you want.</p>
+            </li>
+            <li>
+              <h3>Six guides</h3>
+              <p>Testing, measuring, routes, set and setting, and what to do in an emergency.</p>
+            </li>
+            <li>
+              <h3>Friends</h3>
+              <p>Log a dose somebody else took, on its own curve, apart from yours.</p>
+            </li>
+            <li>
+              <h3>Brings your old journal</h3>
+              <p>Imports the files of PsychonautWiki Journal.</p>
+            </li>
+            <li>
+              <h3>English and Spanish</h3>
+              <p>Every screen, warning and guide. The descriptions of the substances are in English.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="private">
+        <div class="wrap split">
+          <div>
+            <h2>Private by design, not by promise</h2>
+            <p class="fine">There is no server to send your journal to. The code is public, so anybody can check it.</p>
+            <p class="fine"><a href="/privacy/">Read the privacy policy</a></p>
+          </div>
+          <dl class="facts">
+            <dt>No account, no ads, no tracking</dt>
+            <dd>Zadrya has no analytics and no crash reports. It is free, with nothing to buy.</dd>
+            <dt>Encrypted on your phone</dt>
+            <dd>The journal is stored with AES-256, and its key is in the secure storage of the system.</dd>
+            <dt>One optional connection</dt>
+            <dd>The app can look for newer substance data on GitHub. This is off until you turn it on, and nothing of your journal is sent.</dd>
+            <dt>You can take it or erase it</dt>
+            <dd>Export everything to a file protected with a password. Or wipe everything, for good.</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="sunrise">
+        <svg viewBox="0 0 1440 336" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0b1026" />
+              <stop offset=".5" stop-color="#3a3a6b" />
+              <stop offset="1" stop-color="#d9a55f" />
+            </linearGradient>
+          </defs>
+          <path fill="url(#sky)" d="M0 0 H1440 V336 H0 Z" />
+          <ellipse cx="720" cy="196" rx="118" ry="104" fill="#f1cf86" />
+          <path fill="#f4eedf" d="M0 300 C330 300 470 176 720 176 C970 176 1110 300 1440 300 V336 H0 Z" />
+        </svg>
+      </div>
+      <div class="dawn get">
+        <div class="wrap">
+          <h2>Get Zadrya</h2>
+          <p class="lead">Download the file, open it on your phone and allow the installation. The button always has the newest version.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/Zadrya/Application/releases/latest/download/zadrya.apk">Download for Android</a>
+            <a href="/install/">How to install it</a>
+          </div>
+          <p class="fine">Android 8 or later, about 50 MB. For adults. The iPhone version comes later.</p>
+          <div class="note">
+            <h3>Not medical advice</h3>
+            <p>Zadrya gives harm reduction information. It does not replace a doctor or emergency services, and it does not encourage drug use. In an emergency, call your local emergency number.</p>
+          </div>
+        </div>
+      </div>
     </main>
+    <footer class="dawn">
+      <div class="wrap">
+        <a href="/install/">Install</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/support/">Support</a>
+        <a href="https://github.com/Zadrya/Application">Source code</a>
+        <p>Licensed under GPL-3.0-or-later. Substance data derived from PsychonautWiki, under CC BY-SA 4.0. Zadrya is not medical advice and does not encourage drug use.</p>
+      </div>
+    </footer>
   </body>
 </html>

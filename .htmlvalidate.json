@@ -1,0 +1,8 @@
+{
+  "extends": ["html-validate:recommended", "html-validate:document"],
+  "rules": {
+    "void-style": ["error", { "style": "omit" }],
+    "long-title": "off",
+    "require-sri": "off"
+  }
+}

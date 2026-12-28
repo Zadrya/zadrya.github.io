@@ -8,8 +8,9 @@ SHELL := bash
 
 BASE ?= origin/main
 COMMITLINT := npx --yes --package @commitlint/cli@21.2.4 -- commitlint
+HTML_VALIDATE := npx --yes html-validate@11.30.0
 
-.PHONY: help setup check ci lint licenses test authorship commitlint commitlint-message commitlint-title
+.PHONY: help setup serve check ci lint licenses test authorship commitlint commitlint-message commitlint-title
 
 help: ## List the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  %-20s %s\n", $$1, $$2}'
@@ -17,17 +18,22 @@ help: ## List the targets
 setup: ## Install the git hooks in this clone
 	lefthook install
 
+serve: ## Show the site at http://localhost:8000
+	python3 -m http.server --bind 127.0.0.1 8000
+
 check: lint licenses test ## Fast checks, run before every commit
 
 ci: check authorship commitlint ## Everything CI runs, run before opening a pull request
 
-lint: ## Lint workflows, YAML, Markdown and shell scripts
+lint: ## Lint the pages, workflows, YAML, Markdown and shell scripts
 	actionlint
 	zizmor --no-progress .github/workflows
 	yamllint --strict .
 	markdownlint-cli2 "**/*.md"
 	shellcheck scripts/*.sh .lefthook/*/*.sh
 	scripts/check-no-em-dash.sh
+	$(HTML_VALIDATE) 404.html "**/index.html"
+	scripts/check-site.py
 
 licenses: ## Check that every file has license information (REUSE)
 	reuse lint
@@ -35,6 +41,7 @@ licenses: ## Check that every file has license information (REUSE)
 test: ## Run the tests
 	scripts/test-hooks.sh
 	scripts/test-hooks-isolation.sh
+	scripts/test-check-site.sh
 
 authorship: ## Check author, committer and attribution lines of BASE..HEAD
 	scripts/check-authorship.sh $(BASE)..HEAD
